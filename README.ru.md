@@ -67,15 +67,14 @@
 
 Делаю бесплатные локальные AI-приложения с открытым кодом для всех. Твоя поддержка помогает продолжать =)
 
-<a href="https://timoncool.github.io/YuE2-Studio/donate.html"><img src="dist/badge-donate-ru.svg" height="34" alt="All donation methods"></a>
-<a href="https://dalink.to/nerual_dreming"><img src="dist/badge-card-ru.svg" height="34" alt="Bank card — dalink.to"></a>
-<a href="https://boosty.to/neuro_art"><img src="dist/badge-boosty-ru.svg" height="34" alt="Boosty"></a>
-
-<sub>
-
-**BTC:** `1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC` · **ETH:** `0xb5db65adf478983186d4897ba92fe2c25c594a0c` · **USDT:** `TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C`
-
-</sub>
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/ru-lava-button-0bfddc4f.svg" alt="Из любой страны, в том числе из Китая. Разовый донат · Ежемесячная поддержка. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · «Мир» · СБП" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/ru-boosty-button-48d10290.svg" alt="Из России, Беларуси и СНГ. Ежемесячная подписка. Visa / Mastercard из любой страны (USD, EUR) · карты РФ («Мир») · СБП · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.ru.md"><b>Все способы поддержки с инструкциями</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">на сайте</a>
+</p>
+<!-- donate:end -->
 
 </div>
 

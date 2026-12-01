@@ -205,16 +205,9 @@ const HERO_BADGES = [
   { file: 'youtube', label: 'YouTube', icon: 'youtube', href: 'https://www.youtube.com/@nerual_dreming' },
   { file: 'support', label: 'Support', icon: 'heart', href: 'https://timoncool.github.io/YuE2-Studio/donate.html' },
 ];
-const DONATE_BADGES = [
-  { file: 'donate', label: 'All donation methods', icon: 'heart', href: 'https://timoncool.github.io/YuE2-Studio/donate.html' },
-  { file: 'card', label: 'Bank card — dalink.to', icon: 'card', href: 'https://dalink.to/nerual_dreming' },
-  { file: 'boosty', label: 'Boosty', icon: 'spark', href: 'https://boosty.to/neuro_art' },
-];
 // Translatable badge labels (proper nouns like Telegram, YouTube, Boosty stay the same).
 const BADGE_L10N = {
   Support: { ru: 'Поддержать', zh: '支持', ja: '支援', ko: '후원', pt: 'Apoiar', es: 'Apoyar', fr: 'Soutenir' },
-  'All donation methods': { ru: 'Все способы доната', zh: '全部捐赠方式', ja: 'すべての支援方法', ko: '모든 후원 방법', pt: 'Formas de apoio', es: 'Formas de apoyo', fr: 'Moyens de don' },
-  'Bank card — dalink.to': { ru: 'Карта — dalink.to', zh: '银行卡 — dalink.to', ja: 'カード — dalink.to', ko: '카드 — dalink.to', pt: 'Cartão — dalink.to', es: 'Tarjeta — dalink.to', fr: 'Carte — dalink.to' },
 };
 const badgeLabel = (label, lang) => (lang !== 'en' && BADGE_L10N[label] && BADGE_L10N[label][lang]) || label;
 
@@ -532,7 +525,19 @@ const TECH = `<details>
 
 </details>`;
 
-function readme(s, lang) {
+// The donation widget between these markers is written by the shared studio-hub donate generator; the daily
+// rebuild carries it over from the current README unchanged.
+const DONATE_START = '<!-- donate:start -->';
+const DONATE_END = '<!-- donate:end -->';
+async function donateBlock(path) {
+  const raw = await readFile(path, 'utf8');
+  const a = raw.indexOf(DONATE_START);
+  const b = raw.indexOf(DONATE_END);
+  if (a < 0 || b < a) throw new Error(`[ERROR] ${path}: no ${DONATE_START} … ${DONATE_END} block to carry over`);
+  return raw.slice(a, b + DONATE_END.length);
+}
+
+function readme(s, lang, donate) {
   const t = T[lang] || T.en;
   const sec = SEC[lang] || SEC.en;
   const file = (l) => (l === 'en' ? 'README.md' : `README.${l}.md`);
@@ -572,13 +577,7 @@ ${more}
 
 ${SUP[lang] || SUP.en}
 
-${badgeRow(DONATE_BADGES, lang)}
-
-<sub>
-
-**BTC:** \`1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC\` · **ETH:** \`0xb5db65adf478983186d4897ba92fe2c25c594a0c\` · **USDT:** \`TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C\`
-
-</sub>
+${donate}
 
 </div>
 
@@ -603,7 +602,7 @@ async function main() {
   await mkdir(join(ROOT, 'dist'), { recursive: true });
   await writeFile(join(ROOT, 'stats.json'), JSON.stringify(stats, null, 2) + '\n');
   for (const c of CATS) await writeFile(join(ROOT, 'dist', `cat-${c.icon}.svg`), catIcon(c.icon));
-  for (const lang of LANGS) for (const b of [...HERO_BADGES, ...DONATE_BADGES]) await writeFile(join(ROOT, 'dist', `badge-${b.file}-${lang}.svg`), badgeSvg(badgeLabel(b.label, lang), b.icon));
+  for (const lang of LANGS) for (const b of HERO_BADGES) await writeFile(join(ROOT, 'dist', `badge-${b.file}-${lang}.svg`), badgeSvg(badgeLabel(b.label, lang), b.icon));
   // one tile per project per language (localized description), so each card is its own clickable link
   const catItems = CATS.flatMap((c) => c.items.map((it) => ({ ...it, stars: starsOf(it.repo), downloads: dlOf(it.repo) })));
   const allTiles = [...featured, ...catItems];
@@ -611,7 +610,8 @@ async function main() {
     for (const p of allTiles) await writeFile(join(ROOT, 'dist', `tile-${p.repo}-${lang}.svg`), tileSvg(p, lang));
     await writeFile(join(ROOT, 'dist', `usage-${lang}.svg`), usageSvg(stats, lang));
     await writeFile(join(ROOT, 'dist', `dev-${lang}.svg`), devSvg(stats, lang));
-    await writeFile(join(ROOT, lang === 'en' ? 'README.md' : `README.${lang}.md`), readme(stats, lang));
+    const readmePath = join(ROOT, lang === 'en' ? 'README.md' : `README.${lang}.md`);
+    await writeFile(readmePath, readme(stats, lang, await donateBlock(readmePath)));
   }
   const tiles = featured.length + CATS.reduce((a, c) => a + c.items.length, 0);
   const weeks = (gh.dev.activity || []).length;
