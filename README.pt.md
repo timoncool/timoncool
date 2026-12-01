@@ -67,15 +67,14 @@
 
 Crio apps de IA gratuitos, open-source e local-first para todos. Seu apoio os mantém vivos =)
 
-<a href="https://timoncool.github.io/YuE2-Studio/donate.html"><img src="dist/badge-donate-pt.svg" height="34" alt="All donation methods"></a>
-<a href="https://dalink.to/nerual_dreming"><img src="dist/badge-card-pt.svg" height="34" alt="Bank card — dalink.to"></a>
-<a href="https://boosty.to/neuro_art"><img src="dist/badge-boosty-pt.svg" height="34" alt="Boosty"></a>
-
-<sub>
-
-**BTC:** `1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC` · **ETH:** `0xb5db65adf478983186d4897ba92fe2c25c594a0c` · **USDT:** `TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C`
-
-</sub>
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/pt-lava-button-cffa4f84.svg" alt="De qualquer país, inclusive da China. Doação única · Apoio mensal. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/pt-boosty-button-e75673bb.svg" alt="Da Rússia, Belarus ou CEI. Assinatura mensal. Visa / Mastercard de qualquer país (USD, EUR) · cartões russos (Mir) · SBP · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.pt.md"><b>Todas as formas de apoiar, com instruções</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">no site</a>
+</p>
+<!-- donate:end -->
 
 </div>
 

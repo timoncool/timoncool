@@ -67,15 +67,14 @@
 
 誰もが使える無料・オープンソース・ローカル優先の AI アプリを作っています。応援が制作を支えます =)
 
-<a href="https://timoncool.github.io/YuE2-Studio/donate.html"><img src="dist/badge-donate-ja.svg" height="34" alt="All donation methods"></a>
-<a href="https://dalink.to/nerual_dreming"><img src="dist/badge-card-ja.svg" height="34" alt="Bank card — dalink.to"></a>
-<a href="https://boosty.to/neuro_art"><img src="dist/badge-boosty-ja.svg" height="34" alt="Boosty"></a>
-
-<sub>
-
-**BTC:** `1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC` · **ETH:** `0xb5db65adf478983186d4897ba92fe2c25c594a0c` · **USDT:** `TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C`
-
-</sub>
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/ja-lava-button-aa4e4f32.svg" alt="中国を含むどの国からでも. 一回限りの寄付 · 毎月の支援. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/ja-boosty-button-0cdb99ac.svg" alt="ロシア・ベラルーシ・CIS から. 毎月のサブスク. Visa / Mastercard（どの国からでも、USD・EUR）· ロシアのカード（Mir）· SBP · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.ja.md"><b>すべての支援方法と手順</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">サイト版</a>
+</p>
+<!-- donate:end -->
 
 </div>
 
