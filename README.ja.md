@@ -78,4 +78,4 @@
 
 </div>
 
-<div align="center"><sub>更新: 2026-12-08 · 利用数は匿名の統計から毎日更新されます。</sub></div>
+<div align="center"><sub>更新: 2026-12-09 · 利用数は匿名の統計から毎日更新されます。</sub></div>
