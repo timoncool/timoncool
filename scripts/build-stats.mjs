@@ -99,21 +99,38 @@ async function fetchGithub() {
   };
 }
 
-// Release-asset download totals via the REST API, for the given repos. Kept separate so the GraphQL query
-// stays under GitHub's node-resource limit. A repo whose releases can't be read counts as 0 (and warns).
+// Count installable app packages, not update manifests (latest.json), checksums or signatures.
+const APP_PACKAGE = /\.(?:exe|msi|msix|dmg|pkg|appimage|deb|rpm|zip|7z|tgz|tar\.(?:gz|xz|bz2))$/i;
+// These projects also publish runtime/engine downloads that are not copies of the app.
+const BUNDLED_DEPENDENCY = /^(?:ace-caption|acemusic-server|hotstep|music-midi|music-train|rvc-burn|onnxruntime)-/i;
+
+// Keep download counts separate from GraphQL to stay under GitHub's node-resource limit.
 async function fetchDownloads(repos) {
   const token = process.env.GITHUB_TOKEN;
   const h = { authorization: `bearer ${token}`, 'user-agent': 'timoncool-stats', accept: 'application/vnd.github+json' };
   const out = new Map();
   await Promise.all(repos.map(async (repo) => {
+    const key = repo.toLowerCase();
     try {
-      const r = await fetch(`https://api.github.com/repos/${LOGIN}/${repo}/releases?per_page=100`, { headers: h });
-      if (!r.ok) { console.warn(`[WARN] downloads ${repo}: HTTP ${r.status}`); out.set(repo.toLowerCase(), 0); return; }
-      const rels = await r.json();
-      out.set(repo.toLowerCase(), rels.reduce((a, rel) => a + (rel.assets || []).reduce((b, x) => b + (x.download_count || 0), 0), 0));
+      let next = `https://api.github.com/repos/${LOGIN}/${repo}/releases?per_page=100`;
+      let total = 0;
+      while (next) {
+        const response = await fetch(next, { headers: h });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        for (const release of await response.json()) {
+          if (release.draft) continue;
+          for (const asset of release.assets || []) {
+            if (APP_PACKAGE.test(asset.name) && !BUNDLED_DEPENDENCY.test(asset.name)) {
+              total += asset.download_count || 0;
+            }
+          }
+        }
+        next = response.headers.get('link')?.match(/<([^>]+)>;\s*rel="next"/)?.[1];
+      }
+      out.set(key, total);
     } catch (e) {
       console.warn(`[WARN] downloads ${repo}: ${e.message}`);
-      out.set(repo.toLowerCase(), 0);
+      out.set(key, 0);
     }
   }));
   return out;
