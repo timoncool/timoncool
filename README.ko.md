@@ -63,7 +63,7 @@
 
 <!-- donate:start -->
 <p>
-<a href="https://app.lava.top/timoncool"><img src=".github/donate/ko-lava-button-f1e2b0d5.svg" alt="중국 포함 모든 국가에서. 일회성 후원 · 월간 후원. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/ko-boosty-button-95c924af.svg" alt="러시아, 벨라루스, CIS에서. 월간 구독. Visa / Mastercard 어느 나라에서나 (USD, EUR) · 러시아 카드 (Mir) · SBP · SberPay" width="370"></a>
+<a href="https://app.lava.top/products/b2b5622d-76aa-4f3f-a551-863974877dc5/46fa7e6f-7a34-4c7c-b171-fab47d03eae0?currency=USD"><img src=".github/donate/ko-lava-button-f1e2b0d5.svg" alt="중국 포함 모든 국가에서. 일회성 후원 · 월간 후원. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/ko-boosty-button-95c924af.svg" alt="러시아, 벨라루스, CIS에서. 월간 구독. Visa / Mastercard 어느 나라에서나 (USD, EUR) · 러시아 카드 (Mir) · SBP · SberPay" width="370"></a>
 </p>
 <p>
 <a href="DONATE.ko.md"><b>모든 후원 방법과 안내</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">사이트에서</a>
