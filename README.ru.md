@@ -19,13 +19,11 @@
 
 ### Избранные приложения
 
-<a href="https://github.com/timoncool/YuE2-Studio"><img src="dist/tile-YuE2-Studio-ru.svg" width="48%" alt="YuE2 Studio"></a> <a href="https://github.com/timoncool/ACE-Step-Studio"><img src="dist/tile-ACE-Step-Studio-ru.svg" width="48%" alt="ACE-Step Studio"></a>
+<a href="https://github.com/timoncool/YuE2-Studio"><img src="dist/tile-YuE2-Studio-ru.svg" width="48%" alt="Ultimate Music Studio"></a> <a href="https://github.com/timoncool/art-studio"><img src="dist/tile-art-studio-ru.svg" width="48%" alt="Art Studio"></a>
 
-<a href="https://github.com/timoncool/dub-studio"><img src="dist/tile-dub-studio-ru.svg" width="48%" alt="Dub Studio"></a> <a href="https://github.com/timoncool/MiniMax-Music3-Studio"><img src="dist/tile-MiniMax-Music3-Studio-ru.svg" width="48%" alt="MiniMax Music3"></a>
+<a href="https://github.com/timoncool/dub-studio"><img src="dist/tile-dub-studio-ru.svg" width="48%" alt="Dub Studio"></a> <a href="https://github.com/timoncool/speech-studio"><img src="dist/tile-speech-studio-ru.svg" width="48%" alt="Speech Studio"></a>
 
-<a href="https://github.com/timoncool/speech-studio"><img src="dist/tile-speech-studio-ru.svg" width="48%" alt="Speech Studio"></a> <a href="https://github.com/timoncool/Bulka"><img src="dist/tile-Bulka-ru.svg" width="48%" alt="Bulka"></a>
-
-<a href="https://github.com/timoncool/dungeon-ultimate"><img src="dist/tile-dungeon-ultimate-ru.svg" width="48%" alt="Dungeon Ultimate"></a>
+<a href="https://github.com/timoncool/Bulka"><img src="dist/tile-Bulka-ru.svg" width="48%" alt="Bulka"></a> <a href="https://github.com/timoncool/dungeon-ultimate"><img src="dist/tile-dungeon-ultimate-ru.svg" width="48%" alt="Dungeon Ultimate"></a>
 
 ### Работа над проектами
 
@@ -41,7 +39,7 @@
 
 <a href="https://github.com/timoncool/telegram-api-mcp"><img src="dist/tile-telegram-api-mcp-ru.svg" width="48%" alt="telegram-api-mcp"></a> <a href="https://github.com/timoncool/civitai-mcp-ultimate"><img src="dist/tile-civitai-mcp-ultimate-ru.svg" width="48%" alt="civitai-mcp-ultimate"></a>
 
-<a href="https://github.com/timoncool/trail-spec"><img src="dist/tile-trail-spec-ru.svg" width="48%" alt="trail-spec"></a> <a href="https://github.com/timoncool/hota-mcp"><img src="dist/tile-hota-mcp-ru.svg" width="48%" alt="HotA MCP"></a>
+<a href="https://github.com/timoncool/trail-spec"><img src="dist/tile-trail-spec-ru.svg" width="48%" alt="trail-spec"></a> <a href="https://github.com/timoncool/google-ai-mode-mcp"><img src="dist/tile-google-ai-mode-mcp-ru.svg" width="48%" alt="Google AI Mode MCP"></a>
 
 #### <img src="dist/cat-agents.svg" width="18" valign="middle"> AI Agents & Claude Code
 
@@ -49,17 +47,13 @@
 
 <a href="https://github.com/timoncool/satori"><img src="dist/tile-satori-ru.svg" width="48%" alt="satori"></a> <a href="https://github.com/timoncool/dream-skill"><img src="dist/tile-dream-skill-ru.svg" width="48%" alt="dream-skill"></a>
 
-<a href="https://github.com/timoncool/angry-switcher"><img src="dist/tile-angry-switcher-ru.svg" width="48%" alt="Angry Switcher"></a> <a href="https://github.com/timoncool/slapbox"><img src="dist/tile-slapbox-ru.svg" width="48%" alt="slapbox"></a>
-
-<a href="https://github.com/timoncool/jarvis-codex-bot"><img src="dist/tile-jarvis-codex-bot-ru.svg" width="48%" alt="Jarvis Codex Bot"></a>
+<a href="https://github.com/timoncool/angry-switcher"><img src="dist/tile-angry-switcher-ru.svg" width="48%" alt="Angry Switcher"></a> <a href="https://github.com/timoncool/opencode-voice-input"><img src="dist/tile-opencode-voice-input-ru.svg" width="48%" alt="OpenCode Voice Input"></a>
 
 #### <img src="dist/cat-tools.svg" width="18" valign="middle"> Tools & Fun
 
 <a href="https://github.com/timoncool/godot-strudel"><img src="dist/tile-godot-strudel-ru.svg" width="48%" alt="Strudel for Godot"></a> <a href="https://github.com/timoncool/hermes-ru-locale"><img src="dist/tile-hermes-ru-locale-ru.svg" width="48%" alt="Hermes RU Locale"></a>
 
 <a href="https://github.com/timoncool/gitlife"><img src="dist/tile-gitlife-ru.svg" width="48%" alt="GitLife"></a> <a href="https://github.com/timoncool/tg-challenge-bot"><img src="dist/tile-tg-challenge-bot-ru.svg" width="48%" alt="tg-challenge-bot"></a>
-
-<a href="https://github.com/timoncool/pip-twin"><img src="dist/tile-pip-twin-ru.svg" width="48%" alt="PiP Twin"></a>
 
 ### Поддержать
 
@@ -78,4 +72,4 @@
 
 </div>
 
-<div align="center"><sub>Обновлено: 2026-12-20 · Числа использования обновляются раз в сутки из анонимной статистики.</sub></div>
+<div align="center"><sub>Обновлено: 2026-12-21 · Числа использования обновляются раз в сутки из анонимной статистики.</sub></div>
