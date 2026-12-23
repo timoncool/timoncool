@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-22T13:17:59.901Z",
+  "updated": "2026-12-23T12:17:59.002Z",
   "window_days": 30,
   "totals": {
-    "people": 13778,
-    "installs": 16768
+    "people": 13807,
+    "installs": 16757
   },
   "programs": [
     {
       "id": "yue2",
-      "people": 11152,
-      "installs": 12515
+      "people": 11173,
+      "installs": 12504
     },
     {
       "id": "speech",
-      "people": 1413,
-      "installs": 1471
+      "people": 1423,
+      "installs": 1484
     },
     {
       "id": "ace",
-      "people": 1078,
-      "installs": 1155
+      "people": 1060,
+      "installs": 1131
     },
     {
       "id": "dub",
-      "people": 889,
-      "installs": 924
+      "people": 877,
+      "installs": 909
     },
     {
       "id": "minimax",
-      "people": 449,
-      "installs": 464
+      "people": 439,
+      "installs": 452
     },
     {
       "id": "art",
-      "people": 118,
-      "installs": 120
+      "people": 158,
+      "installs": 162
     },
     {
       "id": "dungeon",
-      "people": 57,
-      "installs": 62
+      "people": 52,
+      "installs": 57
     },
     {
       "id": "bulka",
@@ -48,35 +48,35 @@
     },
     {
       "id": "livenpcs",
-      "people": 5,
-      "installs": 5
+      "people": 6,
+      "installs": 6
     },
     {
       "id": "videosos",
       "people": 1,
-      "installs": 8
+      "installs": 7
     }
   ],
   "spread": [
     {
       "programs": 1,
-      "people": 12656
+      "people": 12697
     },
     {
       "programs": 2,
-      "people": 900
+      "people": 881
     },
     {
       "programs": 3,
-      "people": 177
+      "people": 182
     },
     {
       "programs": 4,
-      "people": 30
+      "people": 31
     },
     {
       "programs": 5,
-      "people": 12
+      "people": 13
     },
     {
       "programs": 6,
@@ -86,27 +86,27 @@
   "languages": [
     {
       "k": "en",
-      "installs": 7189
+      "installs": 7159
     },
     {
       "k": "zh",
-      "installs": 5026
+      "installs": 5022
     },
     {
       "k": "ru",
-      "installs": 3926
+      "installs": 3961
     },
     {
       "k": "pt",
-      "installs": 342
+      "installs": 334
     },
     {
       "k": "de",
-      "installs": 247
+      "installs": 253
     },
     {
       "k": "ja",
-      "installs": 143
+      "installs": 138
     },
     {
       "k": "ko",
@@ -114,11 +114,11 @@
     },
     {
       "k": "es",
-      "installs": 71
+      "installs": 69
     },
     {
       "k": "fr",
-      "installs": 52
+      "installs": 54
     },
     {
       "k": "hu",
@@ -164,170 +164,170 @@
   "countries": [
     {
       "k": "other",
-      "installs": 5669
+      "installs": 5704
     },
     {
       "k": "us",
-      "installs": 1847
+      "installs": 1833
     },
     {
       "k": "ru",
-      "installs": 1139
+      "installs": 1149
     },
     {
       "k": "de",
-      "installs": 996
+      "installs": 1002
     },
     {
       "k": "jp",
-      "installs": 924
+      "installs": 898
     },
     {
       "k": "hk",
-      "installs": 630
+      "installs": 626
     },
     {
       "k": "nl",
-      "installs": 546
+      "installs": 548
     },
     {
       "k": "it",
-      "installs": 467
+      "installs": 469
     },
     {
       "k": "id",
-      "installs": 451
+      "installs": 443
     },
     {
       "k": "kr",
-      "installs": 432
+      "installs": 434
     },
     {
       "k": "fr",
-      "installs": 405
+      "installs": 411
     },
     {
       "k": "br",
-      "installs": 403
+      "installs": 395
     },
     {
       "k": "sg",
-      "installs": 394
+      "installs": 390
     },
     {
       "k": "gb",
-      "installs": 339
+      "installs": 333
+    },
+    {
+      "k": "es",
+      "installs": 304
     },
     {
       "k": "pl",
       "installs": 301
     },
     {
-      "k": "es",
-      "installs": 300
-    },
-    {
       "k": "ua",
-      "installs": 293
+      "installs": 292
     },
     {
       "k": "tw",
-      "installs": 262
+      "installs": 261
     },
     {
       "k": "fi",
-      "installs": 235
+      "installs": 239
     },
     {
       "k": "se",
-      "installs": 198
-    },
-    {
-      "k": "tr",
-      "installs": 182
+      "installs": 196
     },
     {
       "k": "vn",
-      "installs": 177
+      "installs": 178
     },
     {
       "k": "ca",
-      "installs": 173
+      "installs": 176
+    },
+    {
+      "k": "tr",
+      "installs": 176
     },
     {
       "k": "in",
-      "installs": 162
+      "installs": 164
     },
     {
       "k": "other",
-      "installs": 2769
+      "installs": 2771
     }
   ],
   "hardware": {
     "vendor": [
       {
         "k": "nvidia",
-        "installs": 13696
+        "installs": 13709
       },
       {
         "k": "amd",
-        "installs": 1128
+        "installs": 1118
       },
       {
         "k": "none",
-        "installs": 894
+        "installs": 885
       },
       {
         "k": "apple",
-        "installs": 766
+        "installs": 760
       },
       {
         "k": "intel",
-        "installs": 360
+        "installs": 364
       },
       {
         "k": "other",
-        "installs": 274
+        "installs": 271
       }
     ],
     "vram": [
       {
         "k": "<=8",
-        "installs": 7481
+        "installs": 7478
       },
       {
         "k": "16",
-        "installs": 3720
+        "installs": 3721
       },
       {
         "k": "12",
-        "installs": 3136
+        "installs": 3147
       },
       {
         "k": "24+",
-        "installs": 1800
+        "installs": 1787
       },
       {
         "k": "?",
-        "installs": 981
+        "installs": 974
       }
     ],
     "backend": [
       {
         "k": "cuda",
-        "installs": 13366
+        "installs": 13383
       },
       {
         "k": "vulkan",
-        "installs": 1876
+        "installs": 1862
       },
       {
         "k": "cpu",
-        "installs": 1048
+        "installs": 1040
       },
       {
         "k": "metal",
-        "installs": 770
+        "installs": 764
       },
       {
         "k": "desktop",
@@ -339,11 +339,11 @@
       },
       {
         "k": "cloud",
-        "installs": 7
+        "installs": 6
       },
       {
         "k": "auto",
-        "installs": 3
+        "installs": 4
       },
       {
         "k": "other",
@@ -354,27 +354,27 @@
   "os": [
     {
       "k": "windows",
-      "installs": 16044
+      "installs": 16041
     },
     {
       "k": "macos",
-      "installs": 915
+      "installs": 910
     },
     {
       "k": "linux",
-      "installs": 585
+      "installs": 581
     }
   ],
   "dev": {
-    "commits": 10075,
-    "pulls": 685,
+    "commits": 10076,
+    "pulls": 669,
     "issues_closed": 568,
     "releases": 283,
-    "stars": 7386,
+    "stars": 7452,
     "activity": [
       {
-        "w": "2025-12-23",
-        "c": 99
+        "w": "2025-12-24",
+        "c": 83
       },
       {
         "w": "2025-12-28",
@@ -582,42 +582,42 @@
       },
       {
         "w": "2026-12-20",
-        "c": 617
+        "c": 618
       }
     ],
-    "downloads": 226717
+    "downloads": 230167
   },
   "repos": [
     {
       "id": "yue2",
       "name": "Ultimate Music Studio",
-      "stars": 3240,
-      "people": 11152,
-      "downloads": 154461,
+      "stars": 3282,
+      "people": 11173,
+      "downloads": 157110,
       "url": "https://github.com/timoncool/YuE2-Studio"
     },
     {
       "id": "art",
       "name": "Art Studio",
-      "stars": 70,
-      "people": 118,
-      "downloads": 766,
+      "stars": 79,
+      "people": 158,
+      "downloads": 1040,
       "url": "https://github.com/timoncool/art-studio"
     },
     {
       "id": "dub",
       "name": "Dub Studio",
-      "stars": 359,
-      "people": 889,
-      "downloads": 14569,
+      "stars": 364,
+      "people": 877,
+      "downloads": 14684,
       "url": "https://github.com/timoncool/dub-studio"
     },
     {
       "id": "speech",
       "name": "Speech Studio",
-      "stars": 456,
-      "people": 1413,
-      "downloads": 14949,
+      "stars": 464,
+      "people": 1423,
+      "downloads": 15144,
       "url": "https://github.com/timoncool/speech-studio"
     },
     {
@@ -625,15 +625,15 @@
       "name": "Bulka",
       "stars": 80,
       "people": 23,
-      "downloads": 754,
+      "downloads": 763,
       "url": "https://github.com/timoncool/Bulka"
     },
     {
       "id": "dungeon",
       "name": "Dungeon Ultimate",
       "stars": 42,
-      "people": 57,
-      "downloads": 975,
+      "people": 52,
+      "downloads": 978,
       "url": "https://github.com/timoncool/dungeon-ultimate"
     }
   ]
