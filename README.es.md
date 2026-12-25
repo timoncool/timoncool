@@ -72,4 +72,4 @@ Creo apps de IA gratuitas, open-source y local-first para todos. Tu apoyo las ma
 
 </div>
 
-<div align="center"><sub>Actualizado: 2026-12-24 · Los números de uso se actualizan a diario desde estadísticas anónimas.</sub></div>
+<div align="center"><sub>Actualizado: 2026-12-25 · Los números de uso se actualizan a diario desde estadísticas anónimas.</sub></div>
